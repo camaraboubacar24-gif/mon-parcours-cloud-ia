@@ -6,7 +6,7 @@ Les badges, ce sont les cours gratuits que j'ai terminés. Les certifications, c
 
 | Certification | Organisme | Date | Lien |
 | --- | --- | --- | --- |
-| AZ-104 (en préparation) | Microsoft | | |
+| MD-102 (en préparation) | Microsoft | | |
 
 ## Badges
 
@@ -14,3 +14,4 @@ Les badges, ce sont les cours gratuits que j'ai terminés. Les certifications, c
 | --- | --- | --- | --- |
 | Networking Basics | Cisco | | |
 | Claude 101 | Anthropic (Claude Academy) | 2026-11-19 | *(ajoute le lien de ton badge)* |
+| AI Fluency: Framework and foundations | Anthropic (Claude Academy) | 2026-11-23 | *(ajoute le lien de ton badge)* |
